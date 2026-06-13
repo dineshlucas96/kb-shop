@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="KB Homebakes & Cakes – Freshly Baked Happiness, Made With Love. Customized cakes, brownies, biscuits, cupcakes, tea cakes and desserts. Call 78457 57516.">
+  <meta name="keywords"
+    content="KB Homebakes, custom cakes, brownies, cupcakes, biscuits, tea cakes, homemade bakery, birthday cakes, celebration cakes">
+  <meta name="author" content="KB Homebakes & Cakes">
+  <meta property="og:title" content="KB Homebakes & Cakes – Freshly Baked Happiness">
+  <meta property="og:description" content="Handcrafted cakes, brownies, biscuits, and desserts made with love.">
+  <meta property="og:type" content="website">
+  <title>KB Homebakes & Cakes | Freshly Baked Happiness, Made With Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&family=Dancing+Script:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============================================================ NAVBAR -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="KB Homebakes & Cakes home">
+        <span class="nav-logo-main"></span>
+        <span class="nav-logo-tag"></span>
+      </a>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="nav-cta">Order Now</a>
+      </div>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+    <a href="#hero" onclick="closeMobile()">Home</a>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#menu" onclick="closeMobile()">Menu</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#gallery" onclick="closeMobile()">Gallery</a>
+    <a href="#reviews" onclick="closeMobile()">Reviews</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- ============================================================ HERO -->
+  <section id="hero" aria-label="Welcome to KB Homebakes & Cakes">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-circles">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <span class="hero-eyebrow">✦ Welcome to KB Homebakes & Cakes ✦</span>
+        <h1 class="hero-headline">Handcrafted Cakes &amp; Desserts <em>Made With Love</em></h1>
+        <p class="hero-sub">From customized celebration cakes to delicious brownies and biscuits, every bite is freshly
+          baked to perfection — straight from our home kitchen to your heart.</p>
+        <div class="hero-btns">
+          <a href="https://wa.me/917845757516?text=Hi%20KB%20Homebakes%20%26%20Cakes%2C%20I%20would%20like%20to%20place%20an%20order."
+            class="btn btn-gold" target="_blank" rel="noopener">🛒 Order Now</a>
+          <a href="#menu" class="btn btn-outline">Explore Menu</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-num" data-target="500">0</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="1000">0</div>
+            <div class="stat-label">Cakes Delivered</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-target="50">0</div>
+            <div class="stat-label">Flavours</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">⭐ 5</div>
+            <div class="stat-label">Star Reviews</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-cake-display">
+          <span class="cake-emoji-big">🎂</span>
+        </div>
+        <div class="hero-badge top-right"><span class="badge-icon">✨</span>Homemade Quality</div>
+        <div class="hero-badge bottom-left"><span class="badge-icon">🎁</span>Custom Orders</div>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============================================================ CATEGORIES -->
+  <section id="categories" aria-label="Our product categories">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-label">What We Bake</span>
+        <h2 class="section-title">Our Specialties</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">Every item is lovingly handcrafted using premium ingredients — from our home kitchen
+          to your celebration table.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card fade-in" onclick="document.querySelector('#menu').scrollIntoView({behavior:'smooth'})">
+          <span class="cat-icon">🎂</span>
+          <span class="cat-name">Cakes</span>
+        </div>
+        <div class="cat-card fade-in" onclick="document.querySelector('#menu').scrollIntoView({behavior:'smooth'})">
+          <span class="cat-icon">🍫</span>
+          <span class="cat-name">Brownies</span>
+        </div>
+        <div class="cat-card fade-in" onclick="document.querySelector('#menu').scrollIntoView({behavior:'smooth'})">
+          <span class="cat-icon">🧁</span>
+          <span class="cat-name">Cupcakes</span>
+        </div>
+        <div class="cat-card fade-in" onclick="document.querySelector('#menu').scrollIntoView({behavior:'smooth'})">
+          <span class="cat-icon">🍪</span>
+          <span class="cat-name">Biscuits</span>
+        </div>
+        <div class="cat-card fade-in" onclick="document.querySelector('#menu').scrollIntoView({behavior:'smooth'})">
+          <span class="cat-icon">🍞</span>
+          <span class="cat-name">Tea Cakes</span>
+        </div>
+        <div class="cat-card fade-in" onclick="document.querySelector('#menu').scrollIntoView({behavior:'smooth'})">
+          <span class="cat-icon">✨</span>
+          <span class="cat-name">Dream Cakes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ WHY CHOOSE US -->
+  <section id="why" aria-label="Why choose KB Homebakes">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-label">Our Promise</span>
+        <h2 class="section-title">Why Choose Us?</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle" style="color:rgba(255,255,255,0.7)">Every order carries our personal commitment to
+          quality, creativity, and your complete satisfaction.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card fade-in">
+          <span class="why-icon">🌾</span>
+          <div class="why-title">Fresh Ingredients</div>
+          <p class="why-desc">We source only the finest, freshest ingredients for every bake — no shortcuts, no
+            compromises.</p>
+        </div>
+        <div class="why-card fade-in">
+          <span class="why-icon">🏡</span>
+          <div class="why-title">Homemade Quality</div>
+          <p class="why-desc">Baked with the warmth and care of a home kitchen — you taste the difference in every bite.
+          </p>
+        </div>
+        <div class="why-card fade-in">
+          <span class="why-icon">🎨</span>
+          <div class="why-title">Customized Designs</div>
+          <p class="why-desc">Your vision, our craft. We bring your dream cake to life with unique, personalized
+            designs.</p>
+        </div>
+        <div class="why-card fade-in">
+          <span class="why-icon">💰</span>
+          <div class="why-title">Affordable Pricing</div>
+          <p class="why-desc">Premium taste and beautiful presentation at prices that won't make you think twice.</p>
+        </div>
+        <div class="why-card fade-in">
+          <span class="why-icon">👑</span>
+          <div class="why-title">Premium Taste</div>
+          <p class="why-desc">Rich, indulgent flavors crafted with passion — every slice is a moment of pure joy.</p>
+        </div>
+        <div class="why-card fade-in">
+          <span class="why-icon">🚀</span>
+          <div class="why-title">Timely Delivery</div>
+          <p class="why-desc">Your celebration waits for no one. We ensure your order arrives fresh and on time, always.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ ABOUT -->
+  <section id="about" aria-label="About KB Homebakes & Cakes">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual fade-in">
+          <div class="about-img-main">🎂</div>
+          <div class="about-float-card">
+            <div class="num">2+</div>
+            <div class="lbl">Years of Baking</div>
+          </div>
+        </div>
+        <div class="about-content fade-in">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-title" style="text-align:left;">Born From a Passion <br>For Baking</h2>
+          <div class="gold-line" style="margin:0 0 24px;"></div>
+          <p class="about-story">KB Homebakes & Cakes began with a passion for creating delicious homemade desserts that
+            bring joy to every celebration. What started as baking for family and friends soon grew into a beloved home
+            bakery, trusted for its heartfelt quality and creative artistry.</p>
+          <p class="about-story">Every cake, brownie, biscuit, and dessert is handcrafted using premium ingredients and
+            prepared with care, creativity, and meticulous attention to detail.</p>
+          <div class="mvv-grid">
+            <div class="mvv-card">
+              <div class="mvv-title">🎯 Our Mission</div>
+              <p class="mvv-text">To create unforgettable memories through fresh, delicious, and beautifully crafted
+                baked products.</p>
+            </div>
+            <div class="mvv-card">
+              <div class="mvv-title">🌟 Our Vision</div>
+              <p class="mvv-text">To become the most trusted and loved home bakery for customized cakes and desserts.
+              </p>
+            </div>
+          </div>
+          <div class="values-list">
+            <span class="value-pill">Quality</span>
+            <span class="value-pill">Creativity</span>
+            <span class="value-pill">Freshness</span>
+            <span class="value-pill">Customer Satisfaction</span>
+            <span class="value-pill">Innovation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ MENU -->
+  <section id="menu" aria-label="Our menu">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-label">Our Menu</span>
+        <h2 class="section-title">Freshly Baked Favourites</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">Explore our full range of handcrafted baked goods — something delicious for every
+          occasion and every taste.</p>
+      </div>
+      <div class="menu-filters fade-in">
+        <button class="filter-btn active" onclick="filterMenu('all', this)">All Items</button>
+        <button class="filter-btn" onclick="filterMenu('cakes', this)">🎂 Cakes</button>
+        <button class="filter-btn" onclick="filterMenu('brownies', this)">🍫 Brownies</button>
+        <button class="filter-btn" onclick="filterMenu('biscuits', this)">🍪 Biscuits</button>
+        <button class="filter-btn" onclick="filterMenu('teacakes', this)">🍞 Tea Cakes</button>
+        <button class="filter-btn" onclick="filterMenu('cupcakes', this)">🧁 Cupcakes</button>
+      </div>
+
+      <!-- CAKES -->
+      <div class="menu-section" data-category="cakes">
+        <h3 class="menu-section-title">🎂 Cake Varieties</h3>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-card-img">🍰</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Vanilla Fresh Cream Cake</div>
+              <div class="menu-card-desc">Light, airy vanilla sponge layered with fresh whipped cream.</div><span
+                class="menu-card-tag">Classic</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🍫</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Chocolate Fresh Cream Cake</div>
+              <div class="menu-card-desc">Rich chocolate sponge with silky fresh cream layers.</div><span
+                class="menu-card-tag">Favourite</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🎂</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Classic Black Forest</div>
+              <div class="menu-card-desc">Chocolate sponge, whipped cream, and cherries — a timeless classic.</div><span
+                class="menu-card-tag">Classic</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🌟</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Premium Rich Black Forest</div>
+              <div class="menu-card-desc">Elevated Black Forest with dark ganache and premium cherries.</div><span
+                class="menu-card-tag">Premium</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">⬜</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Classic White Forest</div>
+              <div class="menu-card-desc">Delicate white sponge with vanilla cream and white chocolate.</div><span
+                class="menu-card-tag">Classic</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">✨</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Premium Rich White Forest</div>
+              <div class="menu-card-desc">Luxurious white forest with premium Belgian white chocolate.</div><span
+                class="menu-card-tag">Premium</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">❤️</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Classic Red Velvet Cake</div>
+              <div class="menu-card-desc">Moist red velvet layers with smooth cream cheese frosting.</div><span
+                class="menu-card-tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🍓</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Strawberry Red Velvet</div>
+              <div class="menu-card-desc">Red velvet with fresh strawberry cream and strawberry glaze.</div><span
+                class="menu-card-tag">Special</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🍫</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Chocolate Ganache Truffle</div>
+              <div class="menu-card-desc">Intense chocolate cake coated in rich ganache and cocoa.</div><span
+                class="menu-card-tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🥇</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Premium Rich Chocolate Truffle</div>
+              <div class="menu-card-desc">Ultra-decadent truffle cake with Belgian chocolate layers.</div><span
+                class="menu-card-tag">Premium</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🌰</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Ganache Nuts Truffle Cake</div>
+              <div class="menu-card-desc">Chocolate truffle studded with premium mixed nuts.</div><span
+                class="menu-card-tag">Special</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🎉</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Rainbow Cake</div>
+              <div class="menu-card-desc">Vibrant rainbow layers — a showstopper for every celebration.</div><span
+                class="menu-card-tag">Fun</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🌸</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Premium Rasamalai Cake</div>
+              <div class="menu-card-desc">Indulgent rasamalai-inspired cake with saffron and cardamom.</div><span
+                class="menu-card-tag">Fusion</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🌹</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Premium Gulab Jamun Cake</div>
+              <div class="menu-card-desc">Soft gulab jamun pieces nestled within moist cake layers.</div><span
+                class="menu-card-tag">Fusion</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🥛</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Premium Rose Milk Cake</div>
+              <div class="menu-card-desc">Delicate rose milk flavour in a moist, fragrant cake.</div><span
+                class="menu-card-tag">Special</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🍦</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Classic Butterscotch Cake</div>
+              <div class="menu-card-desc">Golden butterscotch cream with crunchy praline toppings.</div><span
+                class="menu-card-tag">Classic</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">👗</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Doll Cake</div>
+              <div class="menu-card-desc">Whimsical princess doll cake — perfect for little celebrations.</div><span
+                class="menu-card-tag">Theme</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">📦</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Bento Cake</div>
+              <div class="menu-card-desc">Adorable mini gift-box cake with personalized messages.</div><span
+                class="menu-card-tag">Trending</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🎊</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Brownie Piñata Cake</div>
+              <div class="menu-card-desc">Stunning piñata cake with brownie surprise inside!</div><span
+                class="menu-card-tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🥮</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Tres Leches Cake</div>
+              <div class="menu-card-desc">Soaked in three milks for an incredibly moist, creamy texture.</div><span
+                class="menu-card-tag">International</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">⭐</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Alia Bhatt's Milk Cake</div>
+              <div class="menu-card-desc">The iconic viral milk cake — creamy, dreamy, and irresistible.</div><span
+                class="menu-card-tag">Viral</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img">🍓</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Chocolate Strawberry Cake</div>
+              <div class="menu-card-desc">Dark chocolate layers with fresh strawberry cream filling.</div><span
+                class="menu-card-tag">Special</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FRUIT FRESH CREAM -->
+      <div class="menu-section" data-category="cakes">
+        <h3 class="menu-section-title">🍓 Fruit Flavoured Fresh Cream Cakes</h3>
+        <div class="menu-list">
+          <div class="menu-list-item"><span>🍓</span><span>Strawberry</span></div>
+          <div class="menu-list-item"><span>🥭</span><span>Mango</span></div>
+          <div class="menu-list-item"><span>🍊</span><span>Orange</span></div>
+          <div class="menu-list-item"><span>🍈</span><span>Litchi</span></div>
+          <div class="menu-list-item"><span>🍍</span><span>Pineapple</span></div>
+          <div class="menu-list-item"><span>🫐</span><span>Blueberry</span></div>
+          <div class="menu-list-item"><span>🍇</span><span>Black Currant</span></div>
+          <div class="menu-list-item"><span>🫐</span><span>Raspberry</span></div>
+          <div class="menu-list-item"><span>🍌</span><span>Banana</span></div>
+          <div class="menu-list-item"><span>🍏</span><span>Green Apple</span></div>
+          <div class="menu-list-item"><span>🥝</span><span>Kiwi</span></div>
+          <div class="menu-list-item"><span>🥥</span><span>Tender Coconut</span></div>
+          <div class="menu-list-item"><span>🌿</span><span>Pistachio</span></div>
+        </div>
+      </div>
+
+      <!-- BROWNIES -->
+      <div class="menu-section" data-category="brownies">
+        <h3 class="menu-section-title">🍫 Brownies</h3>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#3d1a0a,#6b3318)">🍫</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Classic Fudge Brownie</div>
+              <div class="menu-card-desc">Dense, rich, and perfectly fudgy — the brownie as it should be.</div><span
+                class="menu-card-tag">Classic</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#1a0a00,#3d1f10)">🌑</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Dark Chocolate Brownie</div>
+              <div class="menu-card-desc">Intensely dark, bittersweet chocolate for true chocolate lovers.</div><span
+                class="menu-card-tag">Premium</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#2d1208,#5c3318)">🍫</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Triple Chocolate Brownie</div>
+              <div class="menu-card-desc">Dark, milk, and white chocolate chips in every heavenly bite.</div><span
+                class="menu-card-tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#2d1208,#b5451b)">🍫</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">KitKat Brownie</div>
+              <div class="menu-card-desc">Crispy KitKat wafers embedded in a fudgy chocolate brownie.</div><span
+                class="menu-card-tag">Fun</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#1a1a1a,#3d1208)">⚫</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Oreo Brownie</div>
+              <div class="menu-card-desc">Crushed Oreos baked into rich chocolate brownie batter.</div><span
+                class="menu-card-tag">Trending</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#3d2000,#7a4510)">🌰</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Lotus Biscoff Brownie</div>
+              <div class="menu-card-desc">Caramelised Biscoff cookie butter swirled through chocolate fudge.</div><span
+                class="menu-card-tag">Special</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#2d1208,#6b3318)">🍯</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Nutella Brownie</div>
+              <div class="menu-card-desc">Swirls of hazelnut Nutella in a decadent chocolate brownie.</div><span
+                class="menu-card-tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#1a3d00,#2d6618)">🌿</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Ragi Brownie</div>
+              <div class="menu-card-desc">Nutritious finger millet brownie — indulgent and wholesome.</div><span
+                class="menu-card-tag">Healthy</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#0a0a1a,#1a1a3d)">🫐</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Karuppu Kavuni Brownie</div>
+              <div class="menu-card-desc">Black rice brownie — a unique, antioxidant-rich indulgence.</div><span
+                class="menu-card-tag">Signature</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#2d1208,#8b4513)">🌾</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Health Mix Brownie</div>
+              <div class="menu-card-desc">Packed with wholesome grains — guilt-free chocolate goodness.</div><span
+                class="menu-card-tag">Healthy</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#3d1a0a,#7a3318)">🎁</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Lava Brownie</div>
+              <div class="menu-card-desc">Warm, gooey chocolate lava flows from the centre — pure bliss.</div><span
+                class="menu-card-tag">Signature</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#2d1208,#5c3318)">🎀</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Assorted Brownies</div>
+              <div class="menu-card-desc">A curated selection of our finest brownies in one gift box.</div><span
+                class="menu-card-tag">Gift</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BISCUITS -->
+      <div class="menu-section" data-category="biscuits">
+        <h3 class="menu-section-title">🌾 Millet Biscuits</h3>
+        <div class="menu-list">
+          <div class="menu-list-item"><span>🌿</span><span>Ragi Biscuits</span></div>
+          <div class="menu-list-item"><span>🌾</span><span>Ragi Oats Biscuits</span></div>
+          <div class="menu-list-item"><span>🌾</span><span>Wheat Biscuits</span></div>
+          <div class="menu-list-item"><span>🌿</span><span>Kambu Biscuits</span></div>
+          <div class="menu-list-item"><span>🌾</span><span>Jowar (Cholam) Biscuits</span></div>
+          <div class="menu-list-item"><span>🫐</span><span>Karuppu Kavuni Biscuits</span></div>
+          <div class="menu-list-item"><span>🍫</span><span>Ragi Choco Chip Biscuits</span></div>
+        </div>
+      </div>
+
+      <div class="menu-section" data-category="biscuits">
+        <h3 class="menu-section-title">🍪 Biscuit Varieties</h3>
+        <div class="menu-list">
+          <div class="menu-list-item"><span>🧂</span><span>Salt Biscuits</span></div>
+          <div class="menu-list-item"><span>🧈</span><span>Ghee Biscuits</span></div>
+          <div class="menu-list-item"><span>🌸</span><span>Karachi Biscuits</span></div>
+          <div class="menu-list-item"><span>🌿</span><span>Jeera Salt Biscuits</span></div>
+          <div class="menu-list-item"><span>🌰</span><span>Nuts Based Biscuits</span></div>
+          <div class="menu-list-item"><span>🍫</span><span>Choco Chip Biscuits</span></div>
+          <div class="menu-list-item"><span>☕</span><span>Tea Time Biscuits</span></div>
+          <div class="menu-list-item"><span>🫐</span><span>Jam Biscuits</span></div>
+          <div class="menu-list-item"><span>🧁</span><span>Nankhatai</span></div>
+          <div class="menu-list-item"><span>🥥</span><span>Coconut Biscuits</span></div>
+        </div>
+      </div>
+
+      <!-- TEA CAKES -->
+      <div class="menu-section" data-category="teacakes">
+        <h3 class="menu-section-title">🍞 Tea Cakes</h3>
+        <div class="menu-list">
+          <div class="menu-list-item"><span>🍞</span><span>Plain Tea Cake</span></div>
+          <div class="menu-list-item"><span>🍫</span><span>Tea Cake with Choco Chips</span></div>
+          <div class="menu-list-item"><span>🎉</span><span>Tutti Frutti Tea Cake</span></div>
+          <div class="menu-list-item"><span>🍫</span><span>Chocolate Tea Cake</span></div>
+          <div class="menu-list-item"><span>🍫</span><span>Chocolate Choco Chip Tea Cake</span></div>
+          <div class="menu-list-item"><span>🌹</span><span>Rose Milk Tea Cake</span></div>
+          <div class="menu-list-item"><span>🌀</span><span>Marble Tea Cake</span></div>
+          <div class="menu-list-item"><span>🌾</span><span>Rava Tea Cake</span></div>
+        </div>
+      </div>
+
+      <!-- CUPCAKES -->
+      <div class="menu-section" data-category="cupcakes">
+        <h3 class="menu-section-title">🧁 Cupcakes & Dream Cakes</h3>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#fde8e8,#f7d6d0)">🧁</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Fresh Cream Frosting Cupcakes</div>
+              <div class="menu-card-desc">Light, airy fresh cream swirled into beautiful cupcake rosettes.</div><span
+                class="menu-card-tag">Classic</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#fdf0e8,#e7d8c9)">🧁</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Bakery Buttercream Cupcakes</div>
+              <div class="menu-card-desc">Classic bakery-style buttercream in vibrant colors and flavors.</div><span
+                class="menu-card-tag">Favourite</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#f0e8fd,#d8cce7)">🧁</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Swiss Meringue Buttercream</div>
+              <div class="menu-card-desc">Silky smooth Swiss meringue — the premium cupcake frosting.</div><span
+                class="menu-card-tag">Premium</span>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-img" style="background:linear-gradient(135deg,#e8f0fd,#c8d8f7)">✨</div>
+            <div class="menu-card-body">
+              <div class="menu-card-name">Dream Cakes – All Flavours</div>
+              <div class="menu-card-desc">Dreamy, customizable cakes available in all our signature flavours.</div><span
+                class="menu-card-tag">Custom</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ SERVICES -->
+  <section id="services" aria-label="Our services">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-label">What We Offer</span>
+        <h2 class="section-title">Our Services</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">From custom birthday cakes to corporate dessert catering — we've got your
+          celebration covered.</p>
+      </div>
+      <div class="services-grid fade-in">
+        <div class="service-card">
+          <span class="service-icon">🎂</span>
+          <div class="service-title">Customized Cakes</div>
+          <p class="service-desc">Your dream cake, made real. Every design is crafted to match your vision, flavour, and
+            occasion perfectly.</p>
+          <div class="service-items">
+            <span class="service-item">Birthday Cakes</span>
+            <span class="service-item">Anniversary Cakes</span>
+            <span class="service-item">Wedding Cakes</span>
+            <span class="service-item">Theme Cakes</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🎁</span>
+          <div class="service-title">Brownie Gift Boxes</div>
+          <p class="service-desc">Beautifully curated brownie boxes — the perfect gift for any occasion, festival, or
+            corporate token.</p>
+          <div class="service-items">
+            <span class="service-item">Gift Boxes</span>
+            <span class="service-item">Festival Hampers</span>
+            <span class="service-item">Custom Packaging</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🍽️</span>
+          <div class="service-title">Dessert Catering</div>
+          <p class="service-desc">Sweeten your events with our professional dessert catering — from cozy family
+            gatherings to large corporate events.</p>
+          <div class="service-items">
+            <span class="service-item">Corporate Events</span>
+            <span class="service-item">School Events</span>
+            <span class="service-item">Birthday Parties</span>
+            <span class="service-item">Family Functions</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">📦</span>
+          <div class="service-title">Bulk Orders</div>
+          <p class="service-desc">Planning a big celebration? We handle bulk orders with custom packaging and special
+            event pricing.</p>
+          <div class="service-items">
+            <span class="service-item">Custom Packaging</span>
+            <span class="service-item">Event Orders</span>
+            <span class="service-item">Special Pricing</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🚗</span>
+          <div class="service-title">Home Delivery</div>
+          <p class="service-desc">Fresh from our oven to your doorstep. Every order is safely packaged and delivered
+            with care.</p>
+          <div class="service-items">
+            <span class="service-item">Safe Packaging</span>
+            <span class="service-item">Fresh Delivery</span>
+            <span class="service-item">On-Time Guarantee</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🌾</span>
+          <div class="service-title">Healthy Bakes</div>
+          <p class="service-desc">Nutritious millet biscuits and health mix brownies — because indulgence and wellness
+            can coexist.</p>
+          <div class="service-items">
+            <span class="service-item">Millet Biscuits</span>
+            <span class="service-item">Ragi Brownies</span>
+            <span class="service-item">Health Mix</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ GALLERY -->
+  <section id="gallery" aria-label="Our gallery">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-label">Our Creations</span>
+        <h2 class="section-title">A Feast for the Eyes</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">Every creation tells a story — browse our gallery of handcrafted masterpieces.</p>
+      </div>
+      <div class="gallery-columns fade-in">
+        <div class="gallery-item">
+          <div class="gallery-thumb tall" style="background:linear-gradient(135deg,#f7d6d0,#e7d8c9)">🎂</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Custom Birthday Cake</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb square" style="background:linear-gradient(135deg,#3d1a0a,#7a3318)">🍫</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Fudge Brownie Box</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb wide" style="background:linear-gradient(135deg,#f0e8fd,#d8cce7)">🧁</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Swiss Meringue Cupcakes</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb square" style="background:linear-gradient(135deg,#fde8e8,#f7d6d0)">❤️</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Red Velvet Cake</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb tall" style="background:linear-gradient(135deg,#f7d6d0,#fde8d0)">🍓</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Strawberry Fresh Cream</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb wide" style="background:linear-gradient(135deg,#1a0a00,#3d1f10)">🌑</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Dark Chocolate Truffle</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb square" style="background:linear-gradient(135deg,#e8f0d0,#d0e8b0)">🌿</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Millet Biscuit Selection</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb tall" style="background:linear-gradient(135deg,#fdf0e0,#f8e8c8)">🎉</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Rainbow Celebration Cake</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb square" style="background:linear-gradient(135deg,#e8f8f0,#c8e8d8)">📦</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Bento Cake</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb wide" style="background:linear-gradient(135deg,#fde8f0,#f0d8e8)">🌸</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Rasamalai Premium Cake</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb square" style="background:linear-gradient(135deg,#2d1208,#5c3318)">🎊</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Piñata Brownie Cake</span></div>
+        </div>
+        <div class="gallery-item">
+          <div class="gallery-thumb tall" style="background:linear-gradient(135deg,#f8f0e0,#e8d8c0)">🍪</div>
+          <div class="gallery-overlay"><span class="gallery-caption">Karachi Biscuits</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ REVIEWS -->
+  <section id="reviews" aria-label="Customer reviews">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-label">Happy Customers</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="gold-line"></div>
+        <p class="section-subtitle">Over 500 happy customers and counting — here's what they have to say about their KB
+          Homebakes experience.</p>
+      </div>
+      <div class="reviews-grid fade-in">
+        <div class="review-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="review-text">The chocolate truffle cake was absolutely stunning — beautifully decorated and the
+            flavour was out of this world. My whole family was impressed! Will definitely order again.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">P</div>
+            <div>
+              <div class="reviewer-name">Priya Ramesh</div>
+              <div class="reviewer-date">Birthday Cake • May 2026</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="review-text">Best homemade brownies I've ever had in my life — the Nutella brownie is absolutely
+            divine. I've already ordered twice this month and given them as gifts. Highly recommended!</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">K</div>
+            <div>
+              <div class="reviewer-name">Kavitha Suresh</div>
+              <div class="reviewer-date">Brownie Box • April 2026</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="review-text">Ordered a custom theme cake for my daughter's birthday and it exceeded every
+            expectation. The design was perfect and the taste was incredible. KB Homebakes is simply the best!</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">A</div>
+            <div>
+              <div class="reviewer-name">Ananya Krishnan</div>
+              <div class="reviewer-date">Custom Theme Cake • March 2026</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="review-text">The rasamalai cake was an absolute revelation — never tasted anything like it. Ordered
+            it for our anniversary and it made the evening extra special. Thank you KB Homebakes!</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">S</div>
+            <div>
+              <div class="reviewer-name">Surya & Meena</div>
+              <div class="reviewer-date">Anniversary Cake • February 2026</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="review-text">The millet biscuits are a game changer — wholesome, crunchy, and absolutely delicious.
+            My kids love them and I feel great about giving them a healthy snack. Always fresh, always perfect!</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">D</div>
+            <div>
+              <div class="reviewer-name">Deepa Nair</div>
+              <div class="reviewer-date">Millet Biscuits • January 2026</div>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars" aria-label="5 stars">★★★★★</div>
+          <p class="review-text">Ordered an assorted brownie box for a corporate gifting event and the response was
+            phenomenal. Everyone loved the variety and quality. Punctual delivery and beautifully packaged. Five stars!
+          </p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">R</div>
+            <div>
+              <div class="reviewer-name">Ranjith Menon</div>
+              <div class="reviewer-date">Corporate Order • December 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ FAQ -->
+  <section id="faq" aria-label="Frequently asked questions">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-label">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="faq-list fade-in">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">Do you take custom cake orders? <span
+              class="faq-arrow">▼</span></div>
+          <div class="faq-a">
+            <div class="faq-a-inner">Absolutely! Custom cakes are our specialty. Share your theme, flavour preference,
+              and design inspiration via WhatsApp and we'll craft the perfect cake for your occasion. We recommend
+              placing custom orders at least 3–5 days in advance.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">How early should I place my order? <span
+              class="faq-arrow">▼</span></div>
+          <div class="faq-a">
+            <div class="faq-a-inner">For standard items, 24–48 hours notice is ideal. For custom cakes, elaborate
+              designs, or bulk orders, please place your order at least 3–5 days in advance. For special occasions or
+              peak festive seasons, we recommend ordering even earlier.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">Do you provide home delivery? <span
+              class="faq-arrow">▼</span></div>
+          <div class="faq-a">
+            <div class="faq-a-inner">Yes! We provide home delivery with safe, premium packaging to ensure your order
+              arrives in perfect condition. Delivery availability and charges may vary by location — please message us
+              on WhatsApp to confirm delivery to your area.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">What flavours are available? <span
+              class="faq-arrow">▼</span></div>
+          <div class="faq-a">
+            <div class="faq-a-inner">We offer 50+ flavours across cakes, brownies, biscuits, and tea cakes! From classic
+              vanilla and black forest to unique fusion flavours like rasamalai, gulab jamun, and rose milk — plus 13
+              fruit fresh cream options. Browse our full menu above or ask us for seasonal specials.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">Can I customize brownies and cupcakes?
+            <span class="faq-arrow">▼</span>
+          </div>
+          <div class="faq-a">
+            <div class="faq-a-inner">Yes! Brownies can be ordered in assorted boxes with your choice of flavours, and
+              cupcakes can be customized in any flavour with your preferred frosting — fresh cream, buttercream, or
+              Swiss meringue. We also do custom packaging and personalized messages for gifting.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">How do I place an order? <span
+              class="faq-arrow">▼</span></div>
+          <div class="faq-a">
+            <div class="faq-a-inner">Orders are placed through WhatsApp message only. Simply click the WhatsApp button
+              on this page or call us at 78457 57516 to discuss your order. We'll confirm availability, pricing, and
+              delivery details over chat.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ CONTACT -->
+  <section id="contact" aria-label="Contact us">
+    <div class="container">
+      <div class="text-center fade-in">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Place Your Order Today</h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form fade-in">
+          <h3 style="color:var(--white);margin-bottom:28px;font-size:1.3rem;">Send Us a Message</h3>
+          <div class="form-group"><label for="c-name">Your Name</label><input type="text" id="c-name"
+              placeholder="e.g. Priya Ramesh" required></div>
+          <div class="form-group"><label for="c-phone">Phone Number</label><input type="tel" id="c-phone"
+              placeholder="Your WhatsApp number" required></div>
+          <div class="form-group"><label for="c-email">Email Address</label><input type="email" id="c-email"
+              placeholder="your@email.com"></div>
+          <div class="form-group"><label for="c-msg">Your Message / Order Details</label><textarea id="c-msg"
+              placeholder="Tell us what you'd like to order — flavour, size, date needed..." required></textarea></div>
+          <button class="btn btn-gold" onclick="sendWhatsApp()"
+            style="width:100%;justify-content:center;font-size:1rem;">
+            📱 Send via WhatsApp
+          </button>
+        </div>
+        <div class="contact-info fade-in">
+          <h3>KB Homebakes &amp; Cakes</h3>
+          <p class="contact-tagline">"Freshly Baked Happiness, Made With Love"</p>
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">📞</div>
+              <div>
+                <div class="info-label">Phone / WhatsApp</div>
+                <div class="info-value">78457 57516</div>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div>
+                <div class="info-label">Order Through</div>
+                <div class="info-value">Message Only (WhatsApp)</div>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🚚</div>
+              <div>
+                <div class="info-label">Delivery</div>
+                <div class="info-value">Home Delivery Available</div>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">⏰</div>
+              <div>
+                <div class="info-label">Order Lead Time</div>
+                <div class="info-value">24–48 hrs (Custom: 3–5 days)</div>
+              </div>
+            </div>
+          </div>
+          <div class="social-row">
+            <a href="https://wa.me/917845757516" class="social-btn social-wa" aria-label="WhatsApp" target="_blank"
+              rel="noopener">💬</a>
+            <a href="#" class="social-btn social-ig" aria-label="Instagram" target="_blank" rel="noopener">📸</a>
+            <a href="#" class="social-btn social-fb" aria-label="Facebook" target="_blank" rel="noopener">👍</a>
+          </div>
+          <div class="map-placeholder" onclick="window.open('https://maps.google.com','_blank')" role="button"
+            tabindex="0" aria-label="Open Google Maps">
+            <span class="map-icon">📍</span>
+            <span>View on Google Maps</span>
+            <span style="font-size:0.8rem;opacity:0.6;">Home-based bakery — delivery available</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">KB Homebakes &amp; Cakes</div>
+          <span class="footer-brand-tag">Freshly Baked Happiness, Made With Love</span>
+          <p class="footer-about">A passionate home bakery crafting customized cakes, brownies, biscuits, cupcakes, tea
+            cakes, and desserts — made with love for every celebration.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Products</h4>
+          <ul>
+            <li><a href="#menu">Custom Cakes</a></li>
+            <li><a href="#menu">Brownies</a></li>
+            <li><a href="#menu">Cupcakes</a></li>
+            <li><a href="#menu">Tea Cakes</a></li>
+            <li><a href="#menu">Millet Biscuits</a></li>
+            <li><a href="#menu">Dream Cakes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>📞 78457 57516<br><br>Orders via WhatsApp message only.<br><br>Home delivery available.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2026 KB Homebakes &amp; Cakes. Made with <span class="footer-heart">♥</span> and a
+          lot of butter.</span>
+        <div class="footer-social">
+          <a href="https://wa.me/917845757516" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a>
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👍</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================ WHATSAPP FLOAT -->
+  <div class="wa-float">
+    <div class="wa-tooltip">💬 Chat to Order</div>
+    <a href="https://wa.me/917845757516?text=Hi%20KB%20Homebakes%20%26%20Cakes%2C%20I%20would%20like%20to%20place%20an%20order."
+      class="wa-btn" target="_blank" rel="noopener" aria-label="Order via WhatsApp">💬</a>
+  </div>
+
+  <!-- ============================================================ SCRIPTS -->
+  <script src="main.js"></script>
+
+  /* ---- HAMBURGER ---- */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded', mobileMenu.classList.contains('open'));
+  });
+  function closeMobile() {
+  hamburger.classList.remove('open');
+  mobileMenu.classList.remove('open');
+  hamburger.setAttribute('aria-expanded', 'false');
+  }
+
+  /* ---- SCROLL ANIMATIONS ---- */
+  const faders = document.querySelectorAll('.fade-in');
+  const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+  if (e.isIntersecting) {
+  setTimeout(() => e.target.classList.add('visible'), i * 80);
+  observer.unobserve(e.target);
+  }
+  });
+  }, { threshold: 0.12 });
+  faders.forEach(f => observer.observe(f));
+
+  /* ---- COUNTER ANIMATION ---- */
+  function animateCounter(el, target, suffix = '+') {
+  let start = 0;
+  const duration = 1800;
+  const step = (timestamp) => {
+  if (!start) start = timestamp;
+  const progress = Math.min((timestamp - start) / duration, 1);
+  const eased = 1 - Math.pow(1 - progress, 3);
+  el.textContent = Math.floor(eased * target) + suffix;
+  if (progress < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); } const statsObserver=new
+    IntersectionObserver((entries)=> {
+    entries.forEach(e => {
+    if (e.isIntersecting) {
+    const els = e.target.querySelectorAll('[data-target]');
+    els.forEach(el => animateCounter(el, +el.dataset.target));
+    statsObserver.unobserve(e.target);
+    }
+    });
+    }, { threshold: 0.5 });
+    const statsEl = document.querySelector('.hero-stats');
+    if (statsEl) statsObserver.observe(statsEl);
+
+    /* ---- FAQ ---- */
+    function toggleFaq(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => {
+    i.classList.remove('open');
+    i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+    });
+    if (!isOpen) {
+    item.classList.add('open');
+    btn.setAttribute('aria-expanded', 'true');
+    }
+    }
+
+    /* ---- MENU FILTER ---- */
+    function filterMenu(cat, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.menu-section').forEach(s => {
+    if (cat === 'all' || s.dataset.category === cat) {
+    s.style.display = 'block';
+    } else {
+    s.style.display = 'none';
+    }
+    });
+    }
+
+    /* ---- WHATSAPP FORM ---- */
+    function sendWhatsApp() {
+    const name = document.getElementById('c-name').value.trim();
+    const phone = document.getElementById('c-phone').value.trim();
+    const msg = document.getElementById('c-msg').value.trim();
+    if (!name || !msg) { alert('Please fill in your name and order details.'); return; }
+    const text = encodeURIComponent(`Hi KB Homebakes & Cakes!\n\nName: ${name}\nPhone: ${phone}\n\nOrder
+    Details:\n${msg}`);
+    window.open(`https://wa.me/917845757516?text=${text}`, '_blank');
+    }
+
+    /* ---- ACTIVE NAV LINK ---- */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 100) current = s.id;
+    });
+    navLinks.forEach(a => {
+    a.style.fontWeight = a.getAttribute('href') === '#' + current ? '900' : '700';
+    });
+    });
+    </script>
+</body>
+
+</html>
